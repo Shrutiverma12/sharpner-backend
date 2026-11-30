@@ -1,8 +1,15 @@
 {
+<<<<<<< HEAD
   "name": "middleware",
   "version": "1.0.0",
   "main": "index.js",
   "type": "module",
+=======
+  "name": "firstproject",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+>>>>>>> 23339665256209de1291414f36a928fd05422c18
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node app.js"
